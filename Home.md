@@ -1,1 +1,2 @@
-Welcome to the GrapIt wiki!
+GrapIt
+중등 수학교육 플랫폼입니다.
