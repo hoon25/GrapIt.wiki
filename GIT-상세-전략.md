@@ -12,7 +12,7 @@
   - Deploy Branch
   - `master/#issue_number`
 
-# 🍀commit 규칙
+# 🍀 commit 규칙
 
 1. 제목과 본문을 빈 행으로 구분한다
 2. 제목을 50글자 내로 제한
@@ -68,7 +68,7 @@ See also: #456, #789
 
 
 
-# 🍀PR 규칙
+# 🍀 PR 규칙
 
 - 신규개발 건은 `develop` 을 base로 `feature/#이슈번호` 의 브랜치명으로 생성 후 작업한 다음 PR을 날립니다.
 - 아직 개발 진행 중이라면 `In Progress` 라벨을 달고, 코드리뷰가 필요한 경우 `Asking for Review` 라벨을 답니다. 리뷰 후 리팩토링이 필요하다면 추가로 `refactoring` 라벨을 달아 진행합니다.
